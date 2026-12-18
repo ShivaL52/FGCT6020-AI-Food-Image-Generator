@@ -26,7 +26,7 @@ Google Colab with a GPU (T4). Main libraries: torch, diffusers, transformers, ac
 
 ## How to run
 
-1. Open a notebook in Google Colab and select Runtime → Change runtime type → T4 GPU.
+1. Open a notebook in Google Colab and select Runtime  and channge runtime type to T4 GPU.
 2. Mount Google Drive when asked; the notebooks read and save files in the project folder on Drive.
 3. Run the notebooks in number order (01 to 10).
 
@@ -47,4 +47,4 @@ The Food-101 images and generated images are not included in this repository. Fo
 
 ## AI use
 
-Claude helped to organise project in github explain, write and debug code. I ran all notebooks and checked all outputs myself. Full details are in the AI declaration and Appendix I of the documentation.
+Claude helped to organise project in github explain, and debug code. I ran all notebooks and checked all outputs myself. Full details are in the AI declaration and Appendix I of the documentation.
