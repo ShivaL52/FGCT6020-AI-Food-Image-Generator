@@ -3,7 +3,7 @@
 FGCT6020 Artificial Intelligence and Creativity
 Student: Shiva Lamsal 2413800
 
-This project fine-tunes Stable Diffusion 1.5 with LoRA on chicken curry photos from Food-101 to generate food images for restaurant advertising, using Raj Durbar Indian and Nepalese Restaurant as a case study. Images from the custom LoRA, the base model, ChatGPT and real photos were compared using CLIP, LPIPS and a blind human survey.
+This project fine-tunes Stable Diffusion 1.5 with LoRA on chicken curry images from Food-101 to generate food images for restaurant advertising, using Raj Durbar Indian and Nepalese Restaurant as a case study. Images from the custom LoRA, the base model, ChatGPT and real photos were compared using CLIP, LPIPS and a blind human survey.
 
 ## Notebooks (run in order in Google Colab)
 
@@ -47,4 +47,4 @@ The Food-101 images and generated images are not included in this repository. Fo
 
 ## AI use
 
-Claude (Anthropic) helped explain, write and debug code, and drafted this README. I ran all notebooks and checked all outputs myself. Full details are in the AI declaration and Appendix I of the documentation.
+Claude helped to organise project in github explain, write and debug code. I ran all notebooks and checked all outputs myself. Full details are in the AI declaration and Appendix I of the documentation.
