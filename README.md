@@ -1,7 +1,7 @@
 # FoodVision AI – A Restaurant Food Image Generator
 
-FGCT6020 Artificial Intelligence and Creativity – University for the Creative Arts (2026/27)
-Student: Shiva Lamsal (2413800)
+FGCT6020 Artificial Intelligence and Creativity
+Student: Shiva Lamsal 2413800
 
 This project fine-tunes Stable Diffusion 1.5 with LoRA on chicken curry photos from Food-101 to generate food images for restaurant advertising, using Raj Durbar Indian and Nepalese Restaurant as a case study. Images from the custom LoRA, the base model, ChatGPT and real photos were compared using CLIP, LPIPS and a blind human survey.
 
